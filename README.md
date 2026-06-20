@@ -1,6 +1,6 @@
 # 📱 Customer Review Sentiment Analysis Dashboard
 
-[![Streamlit App](https://sentiment-analysis-dashboard-deployment.streamlit.app/)](YOUR_STREAMLIT_LINK_HERE)
+🔗 **Live Demo:** [Click here to view the deployed app](https://sentiment-analysis-dashboard-deployment.streamlit.app/)
 
 
 A Machine Learning + NLP project that analyzes customer mobile phone reviews and classifies them into **Positive**, **Negative**, or **Neutral** sentiment. The project includes an interactive **Streamlit dashboard** for data exploration, model comparison, and live sentiment prediction.
